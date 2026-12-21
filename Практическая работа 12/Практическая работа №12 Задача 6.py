@@ -10,25 +10,31 @@ if separate_words == 1:
     letters_list.append("_")
     letters_list.append("_")
     letters_list.append("_")
-    letters_list[7] = letters_list[1]
+    letters_list.append("_")
+    letters_list.append("_")
+    letters_list[9] = letters_list[1]
     letters_list[1] = ("_")
 if separate_words == 2:
     letters_list.append("_")
     letters_list.append("_")
     letters_list.append("_")
     letters_list.append("_")
-    letters_list[7] = letters_list[3]
-    letters_list[6] = letters_list[2]
-    letters_list[2] = ("_")
-    letters_list[3] = ("_")
+    letters_list.append("_")
+    letters_list.append("_")
+    letters_list[9] = letters_list[5]
+    letters_list[8] = letters_list[4]
+    letters_list[4] = ("_")
+    letters_list[5] = ("_")
 if separate_words == 3:
     letters_list.append("_")
     letters_list.append("_")
+    letters_list.append("_")
+    letters_list.append("_")
+    letters_list[9] = letters_list[7]
+    letters_list[8] = letters_list[6]
     letters_list[7] = letters_list[5]
-    letters_list[6] = letters_list[4]
-    letters_list[5] = letters_list[3]
-    letters_list[3] = ("_")    
-    letters_list[4] = ("_")
+    letters_list[5] = ("_")
+    letters_list[6] = ("_")
 if separate_words == 4:
     letters_list.append("_")
     letters_list.append("_")
